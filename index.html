@@ -178,6 +178,30 @@
       font-size: 11px;
     }
 
+
+    .app-download {
+      width: min(100%, 560px);
+      margin: 28px auto 0;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--cream);
+    }
+    .app-heading {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: right;
+      justify-content: center;
+    }
+    .app-icon { width: 68px; height: 68px; object-fit: contain; flex-shrink: 0; border-radius: 16px; }
+    .app-heading h2 { margin: 0; color: var(--brand); font-size: clamp(17px, 4vw, 22px); line-height: 1.65; }
+    .app-heading p { margin: 4px 0 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+    .app-download .cta { margin-top: 16px; width: 100%; gap: 9px; min-width: 0; }
+    .app-download .cta svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .app-download .cta:focus-visible { outline: 3px solid var(--brand-dark); outline-offset: 3px; }
+    .app-meta { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+
     @media (max-width: 640px) {
       main {
         justify-content: flex-start;
@@ -221,6 +245,22 @@
       <a class="cta" href="/vcard">ارتباط با ما</a>
       <p class="cta-hint">تماس، شبکه‌های اجتماعی و آدرس فروشگاه</p>
     </div>
+
+
+    <section class="app-download" aria-labelledby="app-title">
+      <div class="app-heading">
+        <img class="app-icon" src="data:image/webp;base64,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" alt="آیکون اپلیکیشن اقساط" width="68" height="68" />
+        <div>
+          <h2 id="app-title">اپلیکیشن محاسبه اقساط</h2>
+          <p>قبل از خرید، قسط‌هات رو حساب کن!</p>
+        </div>
+      </div>
+      <a class="cta" href="https://github.com/doostane2/Aghsat-Releases/releases/latest/download/Aghsat.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        دانلود رایگان نسخه اندروید
+      </a>
+      <p class="app-meta">رایگان • فارسی • محاسبات آفلاین</p>
+    </section>
 
     <footer>ebrm.ir</footer>
   </main>
