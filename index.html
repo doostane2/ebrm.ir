@@ -239,6 +239,50 @@
     body.menu-open{overflow:hidden}
     @media(max-width:640px){.site-topbar{margin-bottom:20px}}
 
+  
+    /* Wide-screen layout; existing mobile layout remains unchanged. */
+    @media (min-width: 900px) {
+      main {
+        width: min(100% - 80px, 1120px);
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+        column-gap: 48px;
+        align-items: start;
+        align-content: start;
+        justify-items: center;
+        padding: 28px 0 32px;
+      }
+      main > * { grid-column: 1 / -1; }
+      .site-topbar { margin-bottom: 20px; }
+      .logo { width: 140px; margin-bottom: 12px; }
+      h1 { font-size: clamp(32px, 3.5vw, 44px); }
+      .intro { max-width: 850px; margin-top: 16px; }
+      .categories { margin-top: 20px; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+      .cta-wrap { margin-top: 20px; }
+      .local-info {
+        grid-column: 1;
+        grid-row: 9;
+        width: 100%;
+        margin: 32px 0 0;
+        padding: 0;
+        border-top: 0;
+        justify-self: stretch;
+      }
+      .local-info h2:first-child { margin-top: 0; }
+      .app-download {
+        grid-column: 2;
+        grid-row: 9;
+        width: 100%;
+        margin: 32px 0 0;
+        padding: 18px;
+        justify-self: stretch;
+      }
+      .app-heading { gap: 10px; }
+      .app-heading h2 { font-size: 19px; }
+      .app-icon { width: 56px; height: 56px; }
+      footer { margin-top: 24px; }
+    }
+
   </style>
 </head>
 
