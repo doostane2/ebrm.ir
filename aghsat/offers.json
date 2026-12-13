@@ -22,6 +22,19 @@
       "enabled": true,
       "image": "/aghsat/banners/0fd1b2e1-d8cc-4840-8b8d-5f4491c7cefd.jpg",
       "url": "https://ebrm.ir/offers/?id=d85a3bb6-844a-4c76-9834-984956b36a9b"
+    },
+    {
+      "id": "5a5241a7-6e97-4f2f-921c-f69cb98b3032",
+      "title": "پیج اینستاگرام",
+      "description": "",
+      "priority": 3,
+      "start": null,
+      "end": null,
+      "enabled": true,
+      "slug": "",
+      "destination": "https://www.instagram.com/ebrm_ir",
+      "image": "/aghsat/banners/96fb79a7-f6c0-4c3b-afc9-b04f4be1892d.jpg",
+      "url": "https://www.instagram.com/ebrm_ir"
     }
   ]
 }
