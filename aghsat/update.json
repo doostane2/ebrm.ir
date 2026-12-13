@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "enabled": false,
-  "latest_version": "",
-  "latest_version_code": 0,
+  "enabled": true,
+  "latest_version": "1.4.4",
+  "latest_version_code": 9,
   "minimum_supported_version_code": 0,
-  "release_notes": "",
+  "release_notes": "- بازطراحی صفحه بررسی به‌روزرسانی\r\n- بهبود تجربه کاربری هنگام بررسی نسخه جدید",
   "download_url": "https://github.com/doostane2/Aghsat-Releases/releases/latest/download/Aghsat.apk"
 }
