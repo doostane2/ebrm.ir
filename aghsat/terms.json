@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 1,
-  "updated_at": "2026-12-14T19:12:00Z",
+  "revision": 2,
+  "updated_at": "2026-12-14T19:48:00.768Z",
   "currency": "toman",
   "rounding": {
     "installment_step": 100000,
