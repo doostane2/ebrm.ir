@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "revision": 4,
-  "updated_at": "2026-12-14T21:13:05.466Z",
+  "revision": 5,
+  "updated_at": "2026-12-14T21:14:20.934Z",
   "currency": "toman",
   "rounding": {
-    "installment_step": 1000,
+    "installment_step": 1,
     "platform_cash_step": 1000000
   },
   "methods": {
