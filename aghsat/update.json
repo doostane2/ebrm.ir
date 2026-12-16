@@ -1,9 +1,9 @@
 {
   "version": 1,
   "enabled": true,
-  "latest_version": "1.4.4",
-  "latest_version_code": 9,
+  "latest_version": "1.5.0",
+  "latest_version_code": 10,
   "minimum_supported_version_code": 0,
-  "release_notes": "- بازطراحی صفحه بررسی به‌روزرسانی\r\n- بهبود تجربه کاربری هنگام بررسی نسخه جدید",
+  "release_notes": "- محاسبات اختصاصی روش‌های خرید اقساطی\r\n- دریافت آنلاین آخرین شرایط فروش\r\n- تقویم شمسی و نمایش سررسید اقساط\r\n- بهبود مدیریت و نمایش سوابق محاسبات\r\n- امکان تنظیم شیوه نمایش تاریخ\r\n- بهبود رابط کاربری و انیمیشن‌ها\r\n- حفظ اطلاعات فرم هنگام جابه‌جایی بین برنامه‌ها\r\n- رفع ایرادات نسخه‌های قبلی",
   "download_url": "https://github.com/doostane2/Aghsat-Releases/releases/latest/download/Aghsat.apk"
 }
