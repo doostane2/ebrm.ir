@@ -21,7 +21,7 @@
       "priority": 1,
       "start": null,
       "end": null,
-      "enabled": true,
+      "enabled": false,
       "slug": "",
       "destination": "",
       "image": "/aghsat/banners/0fd1b2e1-d8cc-4840-8b8d-5f4491c7cefd.jpg",
