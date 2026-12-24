@@ -8,7 +8,7 @@
       "priority": 1,
       "start": "2026-12-10T20:30:00.000Z",
       "end": "2026-12-21T20:30:00.000Z",
-      "enabled": true,
+      "enabled": false,
       "image": "/aghsat/banners/2e59a21d-1bf7-4e54-a071-2da3796028a8.jpg",
       "url": "https://ebrm.ir/offers/?id=5b5037e8-7a7e-403a-a707-7719600ee8c3"
     },
