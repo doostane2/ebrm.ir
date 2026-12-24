@@ -39,6 +39,19 @@
       "destination": "https://www.instagram.com/ebrm_ir",
       "image": "/aghsat/banners/96fb79a7-f6c0-4c3b-afc9-b04f4be1892d.jpg",
       "url": "https://www.instagram.com/ebrm_ir"
+    },
+    {
+      "id": "e2484a56-c71d-4183-b612-ff060874477b",
+      "title": "فروش اقساطی",
+      "description": "",
+      "priority": 1,
+      "start": null,
+      "end": null,
+      "enabled": true,
+      "slug": "",
+      "destination": "https://www.instagram.com/ebrm_ir",
+      "image": "/aghsat/banners/48d87747-6d16-46f0-83fe-781f6b62f769.png",
+      "url": "https://www.instagram.com/ebrm_ir"
     }
   ]
 }
